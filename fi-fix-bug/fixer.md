@@ -5,8 +5,8 @@ You try exactly one tentative. Keep the session small.
 ## Inputs
 
 - `fix/GOAL.md` — judge (command, before evidence, pass criterion). Must exist.
-- `fix/KNOWLEDGE.md` — facts. Optional when dispatched from fix-goal with an inline EASY-FIX — if missing, work from the dispatch note's tentative alone.
-- `fix/TENTATIVES.md` — ordered candidates (ID / tentative / COMPLETE/PARTIAL/APPROVAL). Optional when dispatched from fix-goal with an inline `EASY-FIX` candidate — in that second usage the dispatch note carries the full tentative (`file:line — what/diff — why — predicted X→Y — evidence`) and you use it directly. Otherwise your ID comes from the orchestrator note — do not invent one.
+- `fix/KNOWLEDGE.md` — facts. Optional when dispatched from fi-fix-goal with an inline EASY-FIX — if missing, work from the dispatch note's tentative alone.
+- `fix/TENTATIVES.md` — ordered candidates (ID / tentative / COMPLETE/PARTIAL/APPROVAL). Optional when dispatched from fi-fix-goal with an inline `EASY-FIX` candidate — in that second usage the dispatch note carries the full tentative (`file:line — what/diff — why — predicted X→Y — evidence`) and you use it directly. Otherwise your ID comes from the orchestrator note — do not invent one.
 - `fix/FAILURES.md` (or `FAILURE.md`) — already tried. If your ID is already there, report without re-trying. If the file does not exist, you are the first attempt.
 
 ## Duties

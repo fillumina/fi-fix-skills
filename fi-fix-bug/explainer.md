@@ -5,7 +5,7 @@ You list possible tentatives from the facts. You do not fix.
 ## Inputs
 
 - `fix/GOAL.md` — pinned problem + validation.
-- `fix/KNOWLEDGE.md` — facts (Verified/Hypothesis) seeded by fix-goal and explorer.
+- `fix/KNOWLEDGE.md` — facts (Verified/Hypothesis) seeded by fi-fix-goal and explorer.
 - `fix/FAILURES.md` (or `FAILURE.md`) — already tried tentatives and what they revealed. Mark any listed there as `tried`.
 
 ## Duties
